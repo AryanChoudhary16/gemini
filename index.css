@@ -1,0 +1,28 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* Base Reset and Styling */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Root container (Vite mounts React in #root) */
+#root {
+  min-height: 100vh; 
+  display: flex;
+  animation: fadeIn 1.5s ease-in;
+  background-color: #f8f8f8; /* Optional clean background */
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
